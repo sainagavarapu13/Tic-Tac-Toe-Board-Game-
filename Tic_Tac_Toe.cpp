@@ -1,7 +1,7 @@
 #include <bits/stdc++.h>
 using namespace std;
 
-class Board {
+class Board { 
     vector<vector<char>> grid;
 
 public:
